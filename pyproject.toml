@@ -1,0 +1,22 @@
+[project]
+name = "noise-robustness-control-dataset"
+version = "0.1.0"
+description = "Controlled synthetic image dataset for studying the effect of Gaussian noise on classifier robustness"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "pillow>=10.0",
+]
+
+[project.scripts]
+generate-dataset = "generate_dataset:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src"]
+
+[dependency-groups]
+dev = []
